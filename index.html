@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Async Diner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>The Async Diner 🍔</h1>
+        <p>A demonstration of asynchronous JavaScript workflow.</p>
+        <button id="startButton">Start Ordering Process</button>
+    </header>
+
+    <main>
+        <section id="menu-section">
+            <h2>Our Menu 📋</h2>
+            <div id="menu-container">
+                <p>Click "Start Ordering Process" to load the menu.</p>
+            </div>
+        </section>
+
+        <section id="order-section">
+            <h2>Order Status 🕒</h2>
+            <div id="status-container">
+                <p>Status: Waiting for process to start...</p>
+            </div>
+            <div id="order-details">
+                </div>
+        </section>
+
+        <section id="thank-you-section">
+            <h2 id="thank-you-message"></h2>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
